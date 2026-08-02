@@ -1,0 +1,392 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./src/assets/images/icons8-full-moon-50.png" type="image/x-icon">
+  <!-- favicon -->
+  <!-- title -->
+  <title>Logos|Cosmos</title>
+
+  <!-- css -->
+  <link href="/src/style.css" rel="stylesheet">
+
+  <!-- google-fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- header -->
+  <header class="p-5 sticky top-0 left-0">
+    <div class="header box flex gap-5 justify-between items-center sticky top-0 bg-transparent">
+      <h2 class="logo"><span>∞</span>Logos & Cosmos</h2>
+      <button class="nav_toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav  gap-3 items-center   uppercase flex">
+        <li><a href="#ciencia">ciencia</a></li>
+        <li><a href="#fe">fe</a></li>
+        <li><a href="#filosofia">filosofia</a></li>
+        <li><a href="#atualidades">atualidades</a></li>
+        <li><a href="#sobre">sobre</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- top_bar -->
+  <div class="top_bar px-5 py-3">
+    <div class="bar box uppercase flex items-center justify-between gap-5 sm: flex-wrap">
+      <span class="date">
+        Quarta-feira, 25 de junho de 2026
+      </span>
+      <ul class="flex items-center justify-between gap-6 list-disc">
+        <li class="list-none">ciencia</li>
+        <li>fe</li>
+        <li>filosofia</li>
+        <li>atualidades</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- hero -->
+  <div class="hero_section px-5 py-14">
+    <div class="hero box flex justify-between items-center gap-6 md:gap-10 ">
+      <div class="hero_img relative">
+        <img src="./src/assets/images/hero.avif" alt="Física Quântica">
+        <span class="category absolute bottom-3 left-4">física quântica</span>
+      </div>
+      <div class="hero_right">
+        <span class="ciencia category">ciencia</span>
+        <h1>A Mecânica Quântica e o Problema da Consciência</h1>
+        <p>O colapso da função de onda exige um observador. Mas o que — ou quem — é esse observador? A fronteira entre
+          física e filosofia da mente nunca foi tão porosa.</p>
+        <div class="author">
+          <h4>dr. rafael monteiro</h4>
+          <span class="date">
+            18 jun. 2026 · 12 min de leitura
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- quote -->
+  <div class="quote box text-center py-12 px-5">
+    <span class="quote_icon">❝</span>
+    <h2>A ciência sem religião é manca, a religião sem ciência é cega.</h2>
+    <div class="author_info">
+      <h4>Albert Einstein</h4>
+      <span class="date">Ciência, Filosofia e Religião: Um Simpósio, 1941</span>
+    </div>
+  </div>
+
+  <!-- articles -->
+  <div class="articles_section px-5 py-14">
+    <div class="articles box">
+      <ul class="article_filters flex gap-1 items-center uppercase ">
+        <li class="filter_btn active" data-filter="todos">todos</li>
+        <li class="filter_btn" data-filter="ciencia">ciencia</li>
+        <li class="filter_btn" data-filter="fe">fe</li>
+        <li class="filter_btn" data-filter="filosofia">filosofia</li>
+        <li class="filter_btn" data-filter="atualidades">atualidades</li>
+      </ul>
+      <div class="article_cards flex gap-2.5 items-start justify-between py-14 flex-wrap">
+
+        <div class="card" data-category="filosofia">
+          <div class="card_img">
+            <img src="./src/assets/images/filosofia1.avif" alt="filosofia">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="filosofia category">
+                filosofia
+              </span>
+              <time datetime="18">18 min</time>
+            </div>
+            <div class="info_text">
+              <h3>Heidegger e a Questão do Ser na Era Digital</h3>
+              <p>O esquecimento do ser que Heidegger diagnosticou no século XX encontra sua forma mais aguda na
+                interface algorítmica. O Dasein tornou-se usuário.</p>
+            </div>
+            <div class="author_info">
+              <h4>Profa. Ines Carvalho</h4>
+              <span class="date">14 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="fe">
+          <div class="card_img">
+            <img src="./src/assets/images/fe1.avif" alt="fe">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="fe category">
+                fe
+              </span>
+              <time datetime="18">15 min</time>
+            </div>
+            <div class="info_text">
+              <h3>Teologia Natural no Século XXI: Razão e Transcendência</h3>
+              <p>Após décadas de secularismo militante, filósofos analíticos reabrem o debate sobre os argumentos
+                cosmoló­gicos. A razão pode chegar onde a ciência hesita.
+              </p>
+            </div>
+            <div class="author_info">
+              <h4>Pe. Marcos Figueira</h4>
+              <span class="date">10 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="atualidades">
+          <div class="card_img">
+            <img src="./src/assets/images/atualidades1.avif" alt="atualidades">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="atualidades category">
+                atualidades
+              </span>
+              <time datetime="18">10 min</time>
+            </div>
+            <div class="info_text">
+              <h3>Inteligência Artificial e os Limites da Ética Humana</h3>
+              <p>Quando sistemas de IA tomam decisões que afetam vidas, quem responde? A crise de responsabilidade moral
+                na era dos modelos de linguagem.
+              </p>
+            </div>
+            <div class="author_info">
+              <h4>Camila Duarte</h4>
+              <span class="date">6 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="filosofia">
+          <div class="card_img">
+            <img src="./src/assets/images/filosofia2.avif" alt="filosofia">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="filosofia category">
+                filosofia
+              </span>
+              <time datetime="18">9 min</time>
+            </div>
+            <div class="info_text">
+              <h3>Simone Weil e a Atenção como Forma de Oração</h3>
+              <p>Para Weil, a atenção plena ao outro é o ato moral por excelência — e também o mais difícil. Uma leitura
+                contemporânea de um pensamento radical.</p>
+            </div>
+            <div class="author_info">
+              <h4>Luísa Amaral</h4>
+              <span class="date">2 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="ciencia">
+          <div class="card_img">
+            <img src="./src/assets/images/ciencia.avif" alt="ciencia">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="ciencia category">
+                ciencia
+              </span>
+              <time datetime="18">14 min</time>
+            </div>
+            <div class="info_text">
+              <h3>O Ajuste Fino do Universo: Acaso ou Necessidade?</h3>
+              <p>As constantes fundamentais da física parecem calibradas para permitir a existência. O princípio
+                antrópico entre a cosmologia e a metafísica.</p>
+            </div>
+            <div class="author_info">
+              <h4>Dr. Paulo Serrano</h4>
+              <span class="date">28 mai. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="fe">
+          <div class="card_img">
+            <img src="./src/assets/images/fe2.avif" alt="fe">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="fe category">
+                fe
+              </span>
+              <time datetime="18">11 min</time>
+            </div>
+            <div class="info_text">
+              <h3>O Silêncio como Linguagem: Mística e Contemplação</h3>
+              <p>Das tradições apofáticas medievais às práticas contemplativas do Oriente, o silêncio tem sido o único
+                vocabulário adequado ao absoluto.
+              </p>
+            </div>
+            <div class="author_info">
+              <h4>Frei Tomás Braga</h4>
+              <span class="date">22 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-category="atualidades">
+          <div class="card_img">
+            <img src="./src/assets/images/atualidades2.avif" alt="atualidades">
+          </div>
+          <div class="card_info">
+            <div class="info_name">
+              <span class="atualidades category">
+                atualidades
+              </span>
+              <time datetime="18">8 min</time>
+            </div>
+            <div class="info_text">
+              <h3>A Crise da Atenção e a Fragmentação do Sujeito Moderno</h3>
+              <p>Notificações, feeds infinitos, dopamina em loop. O que resta do sujeito capaz de contemplação quando o
+                ambiente é projetado para dispersá-lo?
+              </p>
+            </div>
+            <div class="author_info">
+              <h4>Ana Beatriz Lemos</h4>
+              <span class="date">15 jun. 2026</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- about -->
+  <div class="about_section px-5">
+    <div class="about box flex gap-5 items-start justify-beetwen flex-wrap py-14">
+      <div class="about_left">
+        <h2 class="title">
+          Onde a razão encontra <br>
+          <i>o mistério</i>
+        </h2>
+        <p>
+          <i class="text-amber-50">
+            Logos & Cosmos
+          </i> é um espaço de pensamento rigoroso e aberto. Aqui, ciência e fé não são adversárias — são
+          perguntas diferentes diante do mesmo abismo. <br> <br>
+          Filosofia, física, teologia e cultura: reunidas num único lugar para quem recusa simplificações e busca
+          profundidade.
+        </p>
+      </div>
+      <ul class="about_right">
+        <li class="about_card">
+          <ul>
+            <li class="ciencia category">ciencia</li>
+            <li>
+              <h3>340+</h3>
+            </li>
+            <li>
+              <p>Artigos publicados</p>
+            </li>
+          </ul>
+        </li>
+        <li class="about_card">
+          <ul>
+            <li class="filosofia category">filosofia</li>
+            <li>
+              <h3>52</h3>
+            </li>
+            <li>
+              <p>Autores colaboradores</p>
+            </li>
+          </ul>
+        </li>
+        <li class="about_card">
+          <ul>
+            <li class="fe category">fe</li>
+            <li>
+              <h3>18 mil</h3>
+            </li>
+            <li>
+              <p>Leitores mensais</p>
+            </li>
+          </ul>
+        </li>
+        <li class="about_card">
+          <ul>
+            <li class="atualidades category">atualidades</li>
+            <li>
+              <h3>7</h3>
+            </li>
+            <li>
+              <p>Anos de publicação</p>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- contact_section -->
+  <div class="contact_section px-5 py-12">
+    <div class="contact box text-center">
+      <span>Boletim Semanal</span>
+      <h2>
+        Pensamento rigoroso,
+        toda semana na sua caixa.
+      </h2>
+      <p>Sem algoritmos, sem clickbait. Um e-mail semanal com os melhores artigos e uma reflexão editorial.</p>
+      <div class="contact_email flex gap-4 justify-center flex-wrap md:justify-between flex-nowrap">
+        <div class="contact_input w-72">
+          <input type="email" placeholder="seu@email.com" required>
+        </div>
+        <button type="submit">inscrever-se</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="px-5">
+    <div class="footer py-8 box flex items-start gap-10 justify-start flex-wrap">
+      <div class="logo_wrapper">
+        <h2 class="logo"><span>∞</span>Logos & Cosmos</h2>
+        <p class="max-w-96">Publicação independente dedicada ao diálogo entre ciência, fé, filosofia e cultura.</p>
+      </div>
+      <ul class="footer_menues capitalize flex justify-start sm:justify-between gap-10 items-start flex-wrap">
+        <li>
+          <ul class="menu">
+            <li class="menu_title">Seções</li>
+            <li>Ciência</li>
+            <li>Fé</li>
+            <li>Filosofia</li>
+            <li>Atualidades</li>
+          </ul>
+        </li>
+        <li>
+          <ul class="menu">
+            <li class="menu_title">Publicação</li>
+            <li>Sobre nós</li>
+            <li>Colabore</li>
+            <li>Contato</li>
+            <li>Arquivo</li>
+          </ul>
+        </li>
+      </ul>
+      <div class="footer_bottom flex flex-wrap justify-between items-center py-5 gap-5 w-full">
+        <p>© 2026 Logos & Cosmos. Todos os direitos reservados.</p>
+        <p class="w-full sm:w-max">developed by <a href="https://t.me/turopov_hayot">Hayot</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="./src/main.js"></script>
+</body>
+
+</html>
