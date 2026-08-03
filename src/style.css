@@ -106,10 +106,6 @@ header .header .nav li {
 
 }
 
-header .header .nav li:hover {
-  color: var(--title);
-}
-
 /* ------------- top_bar ------------- */
 
 .top_bar {
@@ -551,6 +547,19 @@ footer .footer .footer_menues .menu li:hover {
 
 footer .footer .footer_bottom {
   border-top: 1px solid var(--border);
+}
+
+/* ------------- responsive ------------- */
+
+@media (hover: hover) and (pointer: fine) {
+  .articles .article_filters .filter_btn:hover {
+    border: 1px solid var(--title);
+    color: var(--title);
+  }
+
+  header .header .nav li:hover {
+    color: var(--title);
+  }
 }
 
 @media screen and (max-width:1330px) {
