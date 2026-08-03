@@ -282,12 +282,6 @@ header .header .nav li {
   color: var(--primary);
 }
 
-.articles .article_filters .filter_btn:hover {
-  border: 1px solid var(--title);
-  color: var(--title);
-}
-
-
 .articles .article_cards .card {
   width: 32%;
   cursor: pointer;
