@@ -1,0 +1,60 @@
+{
+    "nav": {
+        "destaque": "Home",
+        "reflexao": "Thought",
+        "artigos": "Articles",
+        "sobre": "About",
+        "newsletter": "Newsletter"
+    },
+    "topbar": {
+        "date": "Wednesday, June 25, 2026"
+    },
+    "hero": {
+        "category": "science",
+        "img_category": "quantum physics",
+        "title": "Quantum Mechanics and the Problem of Consciousness",
+        "desc": "The collapse of the wave function requires an observer. But who — or what — is that observer? The border between physics and philosophy of mind has never been so porous.",
+        "author": "dr. rafael monteiro",
+        "date": "Jun 18, 2026 · 12 min read"
+    },
+    "quote": {
+        "text": "Science without religion is lame, religion without science is blind.",
+        "author": "Albert Einstein",
+        "source": "Science, Philosophy and Religion: A Symposium, 1941"
+    },
+    "filters": {
+        "todos": "all",
+        "ciencia": "science",
+        "fe": "faith",
+        "filosofia": "philosophy",
+        "atualidades": "current"
+    },
+    "about": {
+        "title1": "Where reason meets",
+        "title2": "mystery",
+        "desc1": "Logos & Cosmos is a space for rigorous, open thought. Here, science and faith aren't adversaries — they're different questions before the same abyss.",
+        "desc2": "Philosophy, physics, theology and culture: gathered in one place for those who refuse simplification and seek depth.",
+        "stat1": "Published articles",
+        "stat2": "Contributing authors",
+        "stat3": "Monthly readers",
+        "stat4": "Years publishing"
+    },
+    "contact": {
+        "label": "Weekly newsletter",
+        "title": "Rigorous thought, every week in your inbox.",
+        "desc": "No algorithms, no clickbait. A weekly email with the best articles and an editorial reflection.",
+        "placeholder": "your@email.com",
+        "button": "subscribe"
+    },
+    "footer": {
+        "desc": "Independent publication dedicated to dialogue between science, faith, philosophy and culture.",
+        "sections_title": "Sections",
+        "publication_title": "Publication",
+        "about_us": "About us",
+        "collaborate": "Collaborate",
+        "contact": "Contact",
+        "archive": "Archive",
+        "copyright": "© 2026 Logos & Cosmos. All rights reserved.",
+        "developed": "developed by"
+    }
+}

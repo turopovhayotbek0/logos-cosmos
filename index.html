@@ -26,51 +26,72 @@
   <header class="p-5 sticky top-0 left-0">
     <div class="header box flex gap-5 justify-between items-center sticky top-0 bg-transparent">
       <h2 class="logo"><span>∞</span>Logos & Cosmos</h2>
-      <button class="nav_toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
-      <ul class="nav  gap-3 items-center   uppercase flex">
-        <li><a href="#ciencia">ciencia</a></li>
-        <li><a href="#fe">fe</a></li>
-        <li><a href="#filosofia">filosofia</a></li>
-        <li><a href="#atualidades">atualidades</a></li>
-        <li><a href="#sobre">sobre</a></li>
+      <ul class="nav gap-3 items-center uppercase flex">
+        <li class="lang_dropdown">
+          <button class="lang_current" type="button">
+            <span class="lang_label">UZ</span>
+            <svg class="lang_arrow" width="10" height="6" viewBox="0 0 10 6" fill="none">
+              <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <ul class="lang_options">
+            <li data-lang="uz">UZ</li>
+            <li data-lang="ru">RU</li>
+            <li data-lang="en">EN</li>
+          </ul>
+        </li>
+        <li><a href="#destaque" data-i18n="nav.destaque">destaque</a></li>
+        <li><a href="#reflexao" data-i18n="nav.reflexao">reflexão</a></li>
+        <li><a href="#artigos" data-i18n="nav.artigos">artigos</a></li>
+        <li><a href="#sobre" data-i18n="nav.sobre">sobre</a></li>
+        <li><a href="#newsletter" data-i18n="nav.newsletter">newsletter</a></li>
       </ul>
+      <div class="header_actions flex items-center gap-2">
+        <button id="theme_switch">
+          <img src="./src/assets/images/light_mode.svg" alt="light_mode">
+          <img src="./src/assets/images/dark_mode.svg" alt="dark_mode">
+        </button>
+        <button class="nav_toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <!-- top_bar -->
   <div class="top_bar px-5 py-3">
     <div class="bar box uppercase flex items-center justify-between gap-5 sm: flex-wrap">
-      <span class="date">
+      <span class="date" data-i18n="topbar.date">
         Quarta-feira, 25 de junho de 2026
       </span>
       <ul class="flex items-center justify-between gap-6 list-disc">
-        <li class="list-none">ciencia</li>
-        <li>fe</li>
-        <li>filosofia</li>
-        <li>atualidades</li>
+        <li class="list-none" data-i18n="filters.ciencia">ciencia</li>
+        <li data-i18n="filters.fe">fe</li>
+        <li data-i18n="filters.filosofia">filosofia</li>
+        <li data-i18n="filters.atualidades">atualidades</li>
       </ul>
     </div>
   </div>
 
   <!-- hero -->
-  <div class="hero_section px-5 py-14">
+  <div class="hero_section px-5 py-14" id="destaque">
     <div class="hero box flex justify-between items-center gap-6 md:gap-10 ">
       <div class="hero_img relative">
         <img src="./src/assets/images/hero.avif" alt="Física Quântica">
-        <span class="category absolute bottom-3 left-4">física quântica</span>
+        <span class="category absolute bottom-3 left-4" data-i18n="hero.img_category">física quântica</span>
       </div>
       <div class="hero_right">
-        <span class="ciencia category">ciencia</span>
-        <h1>A Mecânica Quântica e o Problema da Consciência</h1>
-        <p>O colapso da função de onda exige um observador. Mas o que — ou quem — é esse observador? A fronteira entre
+        <span class="ciencia category" data-i18n="hero.category">ciencia</span>
+        <h1 data-i18n="hero.title">A Mecânica Quântica e o Problema da Consciência</h1>
+        <p data-i18n="hero.desc">O colapso da função de onda exige um observador. Mas o que — ou quem — é esse
+          observador? A fronteira entre
           física e filosofia da mente nunca foi tão porosa.</p>
         <div class="author">
-          <h4>dr. rafael monteiro</h4>
-          <span class="date">
+          <h4 data-i18n="hero.author">dr. rafael monteiro</h4>
+          <span class="date" data-i18n="hero.date">
             18 jun. 2026 · 12 min de leitura
           </span>
         </div>
@@ -79,24 +100,24 @@
   </div>
 
   <!-- quote -->
-  <div class="quote box text-center py-12 px-5">
+  <div class="quote box text-center py-12 px-5" id="reflexao">
     <span class="quote_icon">❝</span>
-    <h2>A ciência sem religião é manca, a religião sem ciência é cega.</h2>
+    <h2 data-i18n="quote.text">A ciência sem religião é manca, a religião sem ciência é cega.</h2>
     <div class="author_info">
-      <h4>Albert Einstein</h4>
-      <span class="date">Ciência, Filosofia e Religião: Um Simpósio, 1941</span>
+      <h4 data-i18n="quote.author">Albert Einstein</h4>
+      <span class="date" data-i18n="quote.source">Ciência, Filosofia e Religião: Um Simpósio, 1941</span>
     </div>
   </div>
 
   <!-- articles -->
-  <div class="articles_section px-5 py-14">
+  <div class="articles_section px-5 py-14" id="artigos">
     <div class="articles box">
       <ul class="article_filters flex gap-1 items-center uppercase ">
-        <li class="filter_btn active" data-filter="todos">todos</li>
-        <li class="filter_btn" data-filter="ciencia">ciencia</li>
-        <li class="filter_btn" data-filter="fe">fe</li>
-        <li class="filter_btn" data-filter="filosofia">filosofia</li>
-        <li class="filter_btn" data-filter="atualidades">atualidades</li>
+        <li class="filter_btn active" data-filter="todos" data-i18n="filters.todos">todos</li>
+        <li class="filter_btn" data-filter="ciencia" data-i18n="filters.ciencia">ciencia</li>
+        <li class="filter_btn" data-filter="fe" data-i18n="filters.fe">fe</li>
+        <li class="filter_btn" data-filter="filosofia" data-i18n="filters.filosofia">filosofia</li>
+        <li class="filter_btn" data-filter="atualidades" data-i18n="filters.atualidades">atualidades</li>
       </ul>
       <div class="article_cards flex gap-2.5 items-start justify-between py-14 flex-wrap">
 
@@ -106,7 +127,7 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="filosofia category">
+              <span class="filosofia category" data-i18n="filters.filosofia">
                 filosofia
               </span>
               <time datetime="18">18 min</time>
@@ -129,7 +150,7 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="fe category">
+              <span class="fe category" data-i18n="filters.fe">
                 fe
               </span>
               <time datetime="18">15 min</time>
@@ -153,14 +174,15 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="atualidades category">
+              <span class="atualidades category" data-i18n="filters.atualidades">
                 atualidades
               </span>
               <time datetime="18">10 min</time>
             </div>
             <div class="info_text">
               <h3>Inteligência Artificial e os Limites da Ética Humana</h3>
-              <p>Quando sistemas de IA tomam decisões que afetam vidas, quem responde? A crise de responsabilidade moral
+              <p>Quando sistemas de IA tomam decisões que afetam vidas, quem responde? A crise de responsabilidade
+                moral
                 na era dos modelos de linguagem.
               </p>
             </div>
@@ -177,14 +199,15 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="filosofia category">
+              <span class="filosofia category" data-i18n="filters.filosofia">
                 filosofia
               </span>
               <time datetime="18">9 min</time>
             </div>
             <div class="info_text">
               <h3>Simone Weil e a Atenção como Forma de Oração</h3>
-              <p>Para Weil, a atenção plena ao outro é o ato moral por excelência — e também o mais difícil. Uma leitura
+              <p>Para Weil, a atenção plena ao outro é o ato moral por excelência — e também o mais difícil. Uma
+                leitura
                 contemporânea de um pensamento radical.</p>
             </div>
             <div class="author_info">
@@ -200,7 +223,7 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="ciencia category">
+              <span class="ciencia category" data-i18n="filters.ciencia">
                 ciencia
               </span>
               <time datetime="18">14 min</time>
@@ -223,14 +246,15 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="fe category">
+              <span class="fe category" data-i18n="filters.fe">
                 fe
               </span>
               <time datetime="18">11 min</time>
             </div>
             <div class="info_text">
               <h3>O Silêncio como Linguagem: Mística e Contemplação</h3>
-              <p>Das tradições apofáticas medievais às práticas contemplativas do Oriente, o silêncio tem sido o único
+              <p>Das tradições apofáticas medievais às práticas contemplativas do Oriente, o silêncio tem sido o
+                único
                 vocabulário adequado ao absoluto.
               </p>
             </div>
@@ -247,14 +271,15 @@
           </div>
           <div class="card_info">
             <div class="info_name">
-              <span class="atualidades category">
+              <span class="atualidades category" data-i18n="filters.atualidades">
                 atualidades
               </span>
               <time datetime="18">8 min</time>
             </div>
             <div class="info_text">
               <h3>A Crise da Atenção e a Fragmentação do Sujeito Moderno</h3>
-              <p>Notificações, feeds infinitos, dopamina em loop. O que resta do sujeito capaz de contemplação quando o
+              <p>Notificações, feeds infinitos, dopamina em loop. O que resta do sujeito capaz de contemplação
+                quando o
                 ambiente é projetado para dispersá-lo?
               </p>
             </div>
@@ -270,64 +295,67 @@
   </div>
 
   <!-- about -->
-  <div class="about_section px-5">
+  <div class="about_section px-5" id="sobre">
     <div class="about box flex gap-5 items-start justify-beetwen flex-wrap py-14">
       <div class="about_left">
         <h2 class="title">
-          Onde a razão encontra <br>
-          <i>o mistério</i>
+          <span data-i18n="about.title1">Onde a razão encontra</span> <br>
+          <i data-i18n="about.title2">o mistério</i>
         </h2>
         <p>
           <i class="text-amber-50">
             Logos & Cosmos
-          </i> é um espaço de pensamento rigoroso e aberto. Aqui, ciência e fé não são adversárias — são
-          perguntas diferentes diante do mesmo abismo. <br> <br>
-          Filosofia, física, teologia e cultura: reunidas num único lugar para quem recusa simplificações e busca
-          profundidade.
+          </i>
+          <span data-i18n="about.desc1"> é um espaço de pensamento rigoroso e aberto. Aqui, ciência e fé não são
+            adversárias — são
+            perguntas diferentes diante do mesmo abismo.</span> <br> <br>
+          <span data-i18n="about.desc2">Filosofia, física, teologia e cultura: reunidas num único lugar para quem
+            recusa simplificações e busca
+            profundidade.</span>
         </p>
       </div>
       <ul class="about_right">
         <li class="about_card">
           <ul>
-            <li class="ciencia category">ciencia</li>
+            <li class="ciencia category" data-i18n="filters.ciencia">ciencia</li>
             <li>
               <h3>340+</h3>
             </li>
             <li>
-              <p>Artigos publicados</p>
+              <p data-i18n="about.stat1">Artigos publicados</p>
             </li>
           </ul>
         </li>
         <li class="about_card">
           <ul>
-            <li class="filosofia category">filosofia</li>
+            <li class="filosofia category" data-i18n="filters.filosofia">filosofia</li>
             <li>
               <h3>52</h3>
             </li>
             <li>
-              <p>Autores colaboradores</p>
+              <p data-i18n="about.stat2">Autores colaboradores</p>
             </li>
           </ul>
         </li>
         <li class="about_card">
           <ul>
-            <li class="fe category">fe</li>
+            <li class="fe category" data-i18n="filters.fe">fe</li>
             <li>
               <h3>18 mil</h3>
             </li>
             <li>
-              <p>Leitores mensais</p>
+              <p data-i18n="about.stat3">Leitores mensais</p>
             </li>
           </ul>
         </li>
         <li class="about_card">
           <ul>
-            <li class="atualidades category">atualidades</li>
+            <li class="atualidades category" data-i18n="filters.atualidades">atualidades</li>
             <li>
               <h3>7</h3>
             </li>
             <li>
-              <p>Anos de publicação</p>
+              <p data-i18n="about.stat4">Anos de publicação</p>
             </li>
           </ul>
         </li>
@@ -336,19 +364,20 @@
   </div>
 
   <!-- contact_section -->
-  <div class="contact_section px-5 py-12">
+  <div class="contact_section px-5 py-12" id="newsletter">
     <div class="contact box text-center">
-      <span>Boletim Semanal</span>
-      <h2>
+      <span data-i18n="contact.label">Boletim Semanal</span>
+      <h2 data-i18n="contact.title">
         Pensamento rigoroso,
         toda semana na sua caixa.
       </h2>
-      <p>Sem algoritmos, sem clickbait. Um e-mail semanal com os melhores artigos e uma reflexão editorial.</p>
+      <p data-i18n="contact.desc">Sem algoritmos, sem clickbait. Um e-mail semanal com os melhores artigos e uma
+        reflexão editorial.</p>
       <div class="contact_email flex gap-4 justify-center flex-wrap md:justify-between flex-nowrap">
         <div class="contact_input w-72">
-          <input type="email" placeholder="seu@email.com" required>
+          <input type="email" data-i18n-placeholder="contact.placeholder" placeholder="seu@email.com" required>
         </div>
-        <button type="submit">inscrever-se</button>
+        <button type="submit" data-i18n="contact.button">inscrever-se</button>
       </div>
     </div>
   </div>
@@ -358,31 +387,33 @@
     <div class="footer py-8 box flex items-start gap-10 justify-start flex-wrap">
       <div class="logo_wrapper">
         <h2 class="logo"><span>∞</span>Logos & Cosmos</h2>
-        <p class="max-w-96">Publicação independente dedicada ao diálogo entre ciência, fé, filosofia e cultura.</p>
+        <p class="max-w-96" data-i18n="footer.desc">Publicação independente dedicada ao diálogo entre ciência, fé,
+          filosofia e cultura.</p>
       </div>
       <ul class="footer_menues capitalize flex justify-start sm:justify-between gap-10 items-start flex-wrap">
         <li>
           <ul class="menu">
-            <li class="menu_title">Seções</li>
-            <li>Ciência</li>
-            <li>Fé</li>
-            <li>Filosofia</li>
-            <li>Atualidades</li>
+            <li class="menu_title" data-i18n="footer.sections_title">Seções</li>
+            <li data-i18n="filters.ciencia">Ciência</li>
+            <li data-i18n="filters.fe">Fé</li>
+            <li data-i18n="filters.filosofia">Filosofia</li>
+            <li data-i18n="filters.atualidades">Atualidades</li>
           </ul>
         </li>
         <li>
           <ul class="menu">
-            <li class="menu_title">Publicação</li>
-            <li>Sobre nós</li>
-            <li>Colabore</li>
-            <li>Contato</li>
-            <li>Arquivo</li>
+            <li class="menu_title" data-i18n="footer.publication_title">Publicação</li>
+            <li data-i18n="footer.about_us">Sobre nós</li>
+            <li data-i18n="footer.collaborate">Colabore</li>
+            <li data-i18n="footer.contact">Contato</li>
+            <li data-i18n="footer.archive">Arquivo</li>
           </ul>
         </li>
       </ul>
       <div class="footer_bottom flex flex-wrap justify-between items-center py-5 gap-5 w-full">
-        <p>© 2026 Logos & Cosmos. Todos os direitos reservados.</p>
-        <p class="w-full sm:w-max">developed by <a href="https://t.me/turopov_hayot">Hayot</a></p>
+        <p data-i18n="footer.copyright">© 2026 Logos & Cosmos. Todos os direitos reservados.</p>
+        <p class="w-full sm:w-max"><span data-i18n="footer.developed">developed by</span> <a
+            href="https://t.me/turopov_hayot">Hayot</a></p>
       </div>
     </div>
   </footer>

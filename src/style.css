@@ -1,91 +1,228 @@
 @import "tailwindcss";
 
+.darkmode,
 :root {
-  --primary: #c9a96e;
+  --primary: #c9a96e
+}
+
+.header_actions,
+header {
+  z-index: 999
+}
+
+.articles .article_cards .card:hover h3,
+.filter_btn.active,
+.lang_options li.selected,
+.quote .quote_icon,
+header .header .logo span {
+  color: var(--primary)
+}
+
+:root {
   --title: #e8dfd0;
   --text: #7d7064;
   --category-blue: #78B7FF;
   --border: rgb(38, 36, 32);
+  --bg: #0f0d0b
+}
+
+.darkmode {
+  --title: #2b2118;
+  --text: #6b6258;
+  --category-blue: #3b82f6;
+  --border: #e8ddd0;
+  --bg: #faf7f2
+}
+
+.lang_current,
+.lang_options {
+  border: 1px solid var(--border)
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+.about_section,
+.articles_section,
+.contact_section,
+.hero_section,
+.quote {
+  scroll-margin-top: 110px
 }
 
 body {
-  background: #0f0d0b;
+  background: var(--bg);
+  transition: background .3s, color .3s
 }
 
 .box {
   max-width: 1260px;
-  margin: 0 auto;
+  margin: 0 auto
 }
 
+footer .footer .footer_menues .menu li:hover,
 h1,
 h2,
 h3 {
-  color: var(--title);
+  color: var(--title)
 }
 
-span,
 p,
-time,
 small,
+span,
+time,
 ul {
-  color: var(--text);
+  color: var(--text)
 }
 
-
-
+blockquote,
 h1,
 h2,
 h3,
 h4,
 h5,
-p,
-blockquote {
-  font-family: "Cormorant Garamond", serif;
+p {
+  font-family: "Cormorant Garamond", serif
 }
 
-span,
-ul,
 small,
-time {
-  font-family: "IBM Plex Mono", monospace;
+span,
+time,
+ul {
+  font-family: "IBM Plex Mono"
 }
 
 .category {
   font-size: 10px;
   letter-spacing: 1px;
-  text-transform: uppercase;
+  text-transform: uppercase
 }
 
 .ciencia {
-  color: var(--category-blue);
+  color: var(--category-blue)
 }
 
-/* ------------- header------------- */
+.lang_current,
+.lang_options li {
+  font-size: 11px;
+  color: var(--text);
+  letter-spacing: 1px;
+  cursor: pointer
+}
+
 header {
   border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(10px);
-  z-index: 999;
+  backdrop-filter: blur(10px)
 }
 
 header .header .logo {
   font-size: 22px;
-  font-weight: 900;
+  font-weight: 900
 }
 
 header .header .logo span {
-  color: var(--primary);
   font-size: 12px;
   border: 1px solid var(--primary);
   padding: 7px 12px;
-  margin-right: 10px;
+  margin-right: 10px
+}
+
+.lang_dropdown {
+  position: relative
+}
+
+.lang_current {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: 0 0;
+  padding: 6px 12px;
+  font-family: "IBM Plex Mono", monospace;
+  transition: .3s
+}
+
+.lang_current:hover,
+.lang_dropdown.active .lang_current {
+  border: 1px solid var(--primary);
+  color: var(--primary)
+}
+
+.lang_arrow {
+  transition: transform .3s
+}
+
+.lang_dropdown.active .lang_arrow {
+  transform: rotate(180deg)
+}
+
+.lang_options {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 100%;
+  background: var(--bg);
+  display: none;
+  flex-direction: column;
+  z-index: 10;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .3)
+}
+
+.lang_dropdown.active .lang_options {
+  display: flex
+}
+
+.lang_options li {
+  padding: 8px 14px;
+  transition: .2s;
+  white-space: nowrap
+}
+
+.lang_options li:hover {
+  background: var(--border);
+  color: var(--title)
+}
+
+#theme_switch img:last-child,
+.card.hidden,
+.darkmode #theme_switch img:first-child {
+  display: none
+}
+
+.darkmode #theme_switch img:last-child {
+  display: block
+}
+
+#theme_switch {
+  cursor: pointer;
+  background: 0 0;
+  border: 1px solid var(--title);
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+#theme_switch img {
+  width: 20px;
+  height: 20px
 }
 
 header .header .nav_toggle {
-  background: transparent;
+  background: 0 0;
   padding: 10px;
   border: none;
   cursor: pointer;
-  display: none;
+  display: none
+}
+
+.about_section .about,
+.card .info_text,
+.hero .hero_right p,
+.quote,
+.top_bar {
+  border-bottom: 1px solid var(--border)
 }
 
 header .header .nav_toggle .bar {
@@ -95,57 +232,52 @@ header .header .nav_toggle .bar {
   border-radius: 3px;
   margin: 5px auto;
   background: var(--text);
-  transition: all 300ms ease-in-out;
+  transition: .3s ease-in-out
 }
 
+.about .about_right .about_card:hover,
+.contact .contact_email input:focus,
+.filter_btn.active {
+  border: 1px solid var(--primary)
+}
 
 header .header .nav li {
   font-size: 13px;
   padding: 0 12px;
-  transition: all 300ms ease-in-out;
-
+  transition: .3s ease-in-out
 }
 
-/* ------------- top_bar ------------- */
-
-.top_bar {
-  border-bottom: 1px solid var(--border);
-}
-
+.card .author_info .date,
+.card .info_name time,
 .top_bar .bar {
-  font-size: 10px;
+  font-size: 10px
 }
 
 .top_bar ul {
-  padding: 0 12px 0 0;
+  padding: 0 12px 0 0
 }
-
-/* ------------- hero_section ------------- */
 
 .hero_section .hero .hero_img {
   width: 58%;
-  overflow: hidden;
+  overflow: hidden
 }
 
 .hero_section .hero .hero_img::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top,
-      rgba(0, 0, 0, .8) 0%,
-      rgba(0, 0, 0, .3) 25%,
-      transparent 50%);
-  pointer-events: none;
+  background: linear-gradient(to top, rgba(0, 0, 0, .8) 0, rgba(0, 0, 0, .3) 25%, transparent 50%);
+  pointer-events: none
 }
 
 .hero_section .hero .hero_img img {
   width: 100%;
   display: block;
-  transition: all 800ms ease;
+  transition: .8s
 }
 
 .hero_section .hero .hero_img:hover img {
-  transform: scale(1.06);
+  transform: scale(1.06)
 }
 
 .hero_section .hero .hero_img .category {
@@ -153,66 +285,81 @@ header .header .nav li {
   text-transform: uppercase;
   font-size: 10px;
   letter-spacing: 1px;
-  z-index: 1;
+  z-index: 1
 }
 
-.hero_section .hero .hero_right {
-  width: 40%;
+.hero_section .hero .hero_right,
+footer .footer .logo_wrapper {
+  width: 40%
+}
+
+.quote .author_info::after,
+.quote .author_info::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  width: 50px;
+  height: 1px;
+  background: var(--primary)
 }
 
 .hero .hero_right .ciencia {
   padding-bottom: 10px;
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary)
 }
 
 .hero .hero_right h1 {
   font-size: clamp(26px, 4vw, 45px);
   font-weight: 900;
   line-height: 1;
-  padding: 30px 0 20px 0;
-  transition: all 300ms ease;
+  padding: 30px 0 20px;
+  transition: .3s
 }
 
 .hero .hero_right h1:hover {
   color: var(--primary);
-  cursor: pointer;
+  cursor: pointer
+}
+
+.card .author_info h4,
+.hero .hero_right .author h4,
+.quote .author_info h4 {
+  color: var(--title);
+  font-weight: 700
 }
 
 .hero .hero_right p {
   font-size: 18px;
-  font-weight: bold;
+  font-weight: 700;
   padding-bottom: 20px;
-  margin-bottom: 20px;
-  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px
 }
 
 .hero .hero_right .author h4 {
-  color: var(--title);
-  text-transform: capitalize;
-  font-weight: bold;
+  text-transform: capitalize
 }
 
+.about .about_right .about_card .category,
 .hero .hero_right .author .date {
-  font-size: 12px;
+  font-size: 12px
 }
 
-/* ------------- quote ------------- */
-
-.quote {
-  border-bottom: 1px solid var(--border);
-  border-top: 1px solid var(--border);
+.about_section .about,
+.quote,
+footer,
+footer .footer .footer_bottom {
+  border-top: 1px solid var(--border)
 }
 
 .quote .quote_icon {
-  font-size: 36px;
-  color: var(--primary);
+  font-size: 36px
 }
 
 .quote h2 {
   font-size: 28px;
   font-style: italic;
-  font-weight: bold;
-  margin: 20px 0;
+  font-weight: 700;
+  margin: 20px 0
 }
 
 .quote .author_info {
@@ -220,220 +367,158 @@ header .header .nav li {
   position: relative;
   margin: 0 auto;
   max-width: 450px;
-  display: block;
+  display: block
 }
 
 .quote .author_info::before {
-  content: "";
-  position: absolute;
-  top: 16px;
-  left: 0px;
-  width: 50px;
-  height: 1px;
-  background: var(--primary);
+  left: 0
 }
 
 .quote .author_info::after {
-  content: "";
-  position: absolute;
-  top: 16px;
-  right: 0px;
-  width: 50px;
-  height: 1px;
-  background: var(--primary);
+  right: 0
 }
 
 .quote .author_info h4 {
-  color: var(--title);
-  font-size: 16px;
-  font-weight: bold;
+  font-size: 16px
 }
 
 .quote .author_info .date {
   font-size: 10px;
-  letter-spacing: 1px;
+  letter-spacing: 1px
 }
-
-/* ------------- articles_section ------------- */
 
 .articles .article_filters {
   display: flex;
   overflow-x: auto;
   white-space: nowrap;
-  scrollbar-width: none;
+  scrollbar-width: none
 }
-
-
 
 .articles .article_filters .filter_btn {
   font-size: 12px;
   font-weight: 500;
   padding: 6px 16px;
   border: 1px solid var(--border);
-  transition: all 300ms ease;
+  transition: .3s;
   letter-spacing: 1px;
   flex-shrink: 0;
-  cursor: pointer;
-
-}
-
-.filter_btn.active {
-  border: 1px solid var(--primary);
-  color: var(--primary);
+  cursor: pointer
 }
 
 .articles .article_cards .card {
   width: 32%;
   cursor: pointer;
-  margin-bottom: 20px;
-}
-
-.card.hidden {
-  display: none;
+  margin-bottom: 20px
 }
 
 .articles .article_cards .card:hover img {
-  transform: scale(1.04);
-}
-
-.articles .article_cards .card:hover h3 {
-  color: var(--primary);
+  transform: scale(1.04)
 }
 
 .card .card_img {
-  overflow: hidden;
+  overflow: hidden
 }
-
 
 .card .card_img img {
   width: 100%;
-  transition: all 400ms ease;
+  transition: .4s
 }
 
 .card .info_name {
-  padding: 15px 0;
+  padding: 15px 0
 }
 
 .card .info_name .category {
   font-size: 10px;
   margin-right: 12px;
-  font-weight: 500;
-}
-
-.card .info_name time {
-  font-size: 10px;
+  font-weight: 500
 }
 
 .card .info_text {
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 6px;
+  margin-bottom: 6px
 }
 
 .card .info_text h3 {
   font-size: 22px;
-  font-weight: bold;
+  font-weight: 700;
   line-height: 1.2;
-  transition: all 400ms ease;
+  transition: .4s
 }
 
 .card .info_text p {
   padding: 16px 0;
-  font-size: 18px;
+  font-size: 18px
 }
 
 .card .author_info {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-}
-
-.card .author_info h4 {
-  color: var(--title);
-  font-weight: bold;
-}
-
-.card .author_info .date {
-  font-size: 10px;
+  justify-content: space-between
 }
 
 .filosofia {
-  color: #4fbf95;
+  color: #4fbf95
 }
 
 .fe {
-  color: rgb(242, 200, 46);
+  color: #f2c82e
 }
 
 .atualidades {
-  color: rgb(191, 120, 130);
+  color: #bf7882
 }
 
 .ciencia {
-  color: #8bc0f9;
-}
-
-/* ------------- about_section ------------- */
-
-.about_section .about {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  color: #8bc0f9
 }
 
 .about_section .about .about_left {
-  width: 48%;
-
+  width: 48%
 }
 
 .about .about_left h2 {
   font-size: 54px;
-  font-weight: bold;
+  font-weight: 700;
   line-height: 1;
-  padding-bottom: 20px;
+  padding-bottom: 20px
+}
+
+.about .about_left h2 span {
+  font-family: "Cormorant Garamond", serif !important
 }
 
 .about .about_left p {
-  font-size: 18px;
+  font-size: 18px
 }
 
 .about .about_right {
   width: 48%;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 16px
 }
 
 .about .about_right .about_card {
   width: 100%;
   padding: 20px;
   border: 1px solid var(--border);
-  transition: all 400ms ease;
-}
-
-.about .about_right .about_card:hover {
-  border: 1px solid var(--primary);
-}
-
-.about .about_right .about_card .category {
-  font-size: 12px;
+  transition: .4s
 }
 
 .about .about_right .about_card li h3 {
   font-size: 40px;
-  font-weight: bold;
+  font-weight: 700
 }
 
 .about .about_right .about_card li {
-  line-height: 1.4;
+  line-height: 1.4
 }
-
-
-/* ------------- contact_section ------------- */
 
 .contact_section .contact span {
   color: var(--primary);
   font-size: 11px;
   letter-spacing: 1px;
-  text-transform: uppercase;
+  text-transform: uppercase
 }
 
 .contact_section .contact h2 {
@@ -441,40 +526,37 @@ header .header .nav li {
   max-width: 420px;
   margin: 0 auto;
   line-height: 1;
-  font-weight: bold;
+  font-weight: 700;
   letter-spacing: 1px;
-  padding: 20px 0;
+  padding: 20px 0
 }
 
 .contact_section .contact p {
   font-size: 18px;
-  padding-bottom: 30px;
+  padding-bottom: 30px
 }
 
 .contact_section .contact .contact_email {
   max-width: max-content;
   margin: 0 auto;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "IBM Plex Mono", monospace
 }
 
 .contact .contact_email input {
   border: 1px solid var(--border);
-  background: rgb(38, 35, 33);
+  background: var(--bg);
+  color: var(--title);
   padding: 8px 14px;
-  outline: none;
-  transition: all 300ms ease;
+  outline: 0;
+  transition: .3s;
   margin-right: 20px;
-  width: 100%;
-}
-
-.contact .contact_email input:focus {
-  border: 1px solid var(--primary);
+  width: 100%
 }
 
 .contact .contact_email input::placeholder {
   color: var(--text);
   font-size: 12px;
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "IBM Plex Mono", monospace
 }
 
 .contact .contact_email button {
@@ -484,27 +566,17 @@ header .header .nav li {
   text-transform: uppercase;
   font-size: 12px;
   cursor: pointer;
-  transition: all 200ms ease;
+  transition: .2s
 }
 
 .contact .contact_email button:hover {
-  opacity: 0.9;
-}
-
-/* ------------- footer ------------- */
-
-footer {
-  border-top: 1px solid var(--border);
-}
-
-footer .footer .logo_wrapper {
-  width: 40%;
+  opacity: .9
 }
 
 footer .footer .logo_wrapper .logo {
   font-size: 18px;
   font-weight: 900;
-  padding-bottom: 10px;
+  padding-bottom: 10px
 }
 
 footer .footer .logo_wrapper .logo span {
@@ -512,47 +584,36 @@ footer .footer .logo_wrapper .logo span {
   font-size: 12px;
   border: 1px solid var(--primary);
   padding: 5px 8px;
-  margin-right: 10px;
+  margin-right: 10px
 }
 
 footer .footer .footer_menues {
   width: 40%;
-  font-size: 12px;
+  font-size: 12px
 }
 
 footer .footer .footer_menues .menu {
-  line-height: 2.2;
+  line-height: 2.2
 }
 
 footer .footer .footer_menues .menu .menu_title {
   color: var(--primary);
-  padding-bottom: 10px;
+  padding-bottom: 10px
 }
 
 footer .footer .footer_menues .menu li {
-  transition: all 300ms ease;
-  cursor: pointer;
-
+  transition: .3s;
+  cursor: pointer
 }
 
-footer .footer .footer_menues .menu li:hover {
-  color: var(--title);
-}
-
-footer .footer .footer_bottom {
-  border-top: 1px solid var(--border);
-}
-
-/* ------------- responsive ------------- */
-
-@media (hover: hover) and (pointer: fine) {
+@media (hover:hover) and (pointer:fine) {
   .articles .article_filters .filter_btn:hover {
     border: 1px solid var(--title);
-    color: var(--title);
+    color: var(--title)
   }
 
   header .header .nav li:hover {
-    color: var(--title);
+    color: var(--title)
   }
 }
 
@@ -560,129 +621,121 @@ footer .footer .footer_bottom {
   .hero_section .hero {
     max-width: 90%;
     margin: 0 auto;
-    flex-wrap: wrap-reverse;
+    flex-wrap: wrap-reverse
   }
 
   .hero_section .hero .hero_img {
-    width: 54%;
+    width: 54%
   }
 
+  .about .about_right .about_card .category,
   .hero_section .hero .hero_img .category {
-    font-size: 10px;
+    font-size: 10px
   }
 
   .hero .hero_right {
-    width: 36%;
+    width: 36%
   }
 
   .hero .hero_right h1 {
     font-size: 36px;
-    padding: 25px 0 15px 0;
+    padding: 25px 0 15px
   }
 
   .hero .hero_right p {
     font-size: 16px;
     padding-bottom: 12px;
-    margin-bottom: 12px;
+    margin-bottom: 12px
   }
 
   .about .about_left h2 {
-    font-size: 48px;
+    font-size: 48px
   }
 
   .about .about_left p {
-    font-size: 16px;
+    font-size: 16px
   }
 
   .about .about_right {
-    gap: 12px;
+    gap: 12px
   }
 
   .about .about_right .about_card {
-    padding: 16px;
-  }
-
-  .about .about_right .about_card .category {
-    font-size: 10px;
+    padding: 16px
   }
 
   .about .about_right .about_card li h3 {
-    font-size: 36px;
+    font-size: 36px
   }
 
   .about .about_right .about_card li {
-    line-height: 1.2;
+    line-height: 1.2
   }
 }
 
 @media screen and (max-width:1024px) {
   .hero_section .hero {
-    justify-content: center;
+    justify-content: center
   }
 
   .hero .hero_right {
-    width: 32%;
+    width: 32%
   }
 
   .hero .hero_right h1 {
     font-size: 30px;
-    padding: 20px 0 10px 0;
+    padding: 20px 0 10px
   }
 
   .hero .hero_right p {
     font-size: 16px;
     padding-bottom: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 10px
   }
 
   .hero .hero_right .author h4 {
-    font-size: 14px;
+    font-size: 14px
   }
 
   .hero .hero_right .author .date {
-    font-size: 12px;
+    font-size: 12px
   }
 
   .articles .article_cards .card {
-    width: 49%;
+    width: 49%
   }
 }
 
 @media screen and (max-width:992px) {
-  .hero_section .hero .hero_img {
-    width: 90%;
-  }
 
+  .hero_section .hero .hero_img,
   .hero_section .hero .hero_right {
-    width: 90%;
+    width: 90%
   }
 
   .about_section .about .about_left {
-    width: 100%;
+    width: 100%
   }
 
-  .about_section .about .about_left h2 br {
-    display: none;
-  }
-
+  .about_section .about .about_left h2 br,
   .about_section .about .about_left p br {
-    display: none;
+    display: none
   }
 
   .about_section .about .about_right {
     width: 100%;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr)
   }
 }
 
-@media screen and (max-width:768px) {
+@media screen and (max-width:900px) {
   header .header {
-    backdrop-filter: none !important;
+    backdrop-filter: none !important
   }
 
   header .header .nav {
     display: none;
-    background: #0f0d0b;
+    background: var(--bg);
     flex-direction: column;
     align-items: flex-start;
     position: absolute;
@@ -691,109 +744,133 @@ footer .footer .footer_bottom {
     top: 0;
     right: 0;
     padding: 5rem 1.5rem;
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, .5);
     backdrop-filter: blur(10px);
-    border-radius: 6px;
+    border-radius: 6px
   }
 
   header .header .nav.active {
-    display: flex;
+    display: flex
   }
 
   .nav_toggle {
     display: block !important;
-    z-index: 999;
+    z-index: 999
   }
 
   .nav_toggle.active .bar:nth-child(2) {
-    opacity: 0;
+    opacity: 0
   }
 
-  .nav_toggle.active .bar:nth-child(1) {
+  .nav_toggle.active .bar:first-child {
     transform: translateY(8px) rotate(45deg);
-    background: var(--title);
-
+    background: var(--title)
   }
 
   .nav_toggle.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
-    background: var(--title);
+    background: var(--title)
+  }
 
+  .lang_dropdown {
+    width: 100%;
+    margin-bottom: 10px
+  }
+
+  .lang_current {
+    width: 100%;
+    justify-content: space-between
+  }
+
+  .lang_options {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    border-top: none
   }
 
   .hero_section .hero {
-    max-width: 100%;
+    max-width: 100%
   }
 
-  .hero_section .hero .hero_img {
-    width: 100%;
-  }
-
+  .contact_email .contact_input,
+  .hero_section .hero .hero_img,
   .hero_section .hero .hero_right {
-    width: 100%;
+    width: 100%
   }
 
   .quote h2 {
-    font-size: 24px;
+    font-size: 24px
   }
 
   .about_section .about .about_right {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr)
   }
 
-  .about .about_left h2 {
-    font-size: 32px;
-  }
-
+  .about .about_left h2,
   .contact_section .contact h2 {
-    font-size: 32px;
+    font-size: 32px
   }
 
   .contact_section .contact p {
-    font-size: 16px;
-  }
-
-  .contact_email .contact_input {
-    width: 100%;
-
+    font-size: 16px
   }
 
   .contact .contact_email button {
     padding: 10px 24px;
     width: 100%;
-    text-align: center;
+    text-align: center
   }
-
-
-
 }
-
 
 @media screen and (max-width:638px) {
 
+  .quote h2,
+  header .header .logo {
+    font-size: 20px
+  }
+
+  header .header .logo span {
+    font-size: 12px;
+    padding: 4px 9px
+  }
+
+  #theme_switch {
+    border-radius: 50%;
+    padding: 6px
+  }
+
+  #theme_switch img {
+    width: 16px;
+    height: 16px
+  }
+
+  header .header .nav_toggle {
+    padding: 6px
+  }
+
+  header .header .nav_toggle .bar {
+    width: 25px;
+    height: 3px;
+    margin: 5px auto
+  }
+
+  .top_bar .bar .date,
   .top_bar .bar ul {
-    width: 280px;
-  }
-
-  .top_bar .bar .date {
-    width: 280px;
-  }
-
-  .quote h2 {
-    font-size: 20px;
+    width: 280px
   }
 
   .articles .article_cards .card {
     width: 100%;
-    margin: 0 auto;
+    margin: 0 auto
   }
 
   footer .footer .logo_wrapper {
-    width: 100%;
+    width: 100%
   }
 
   footer .footer .footer_menues {
     width: 100%;
-    font-size: 12px;
+    font-size: 12px
   }
 }

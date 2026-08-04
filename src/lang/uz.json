@@ -1,0 +1,60 @@
+{
+    "nav": {
+        "destaque": "Asosiy",
+        "reflexao": "Fikr",
+        "artigos": "Maqolalar",
+        "sobre": "Biz haqimizda",
+        "newsletter": "Bulleten"
+    },
+    "topbar": {
+        "date": "Chorshanba, 25 iyun 2026"
+    },
+    "hero": {
+        "category": "fan",
+        "img_category": "kvant fizikasi",
+        "title": "Kvant mexanikasi va ong muammosi",
+        "desc": "To'lqin funksiyasining qulashi kuzatuvchini talab qiladi. Lekin bu kuzatuvchi kim — yoki nima? Fizika va ong falsafasi o'rtasidagi chegara hech qachon bunchalik shaffof bo'lmagan edi.",
+        "author": "dr. rafael monteiro",
+        "date": "18 iyun 2026 · 12 daqiqalik o'qish"
+    },
+    "quote": {
+        "text": "Dinsiz fan cho'loq, fansiz din esa ko'r.",
+        "author": "Albert Eynshteyn",
+        "source": "Fan, Falsafa va Din: Simpozium, 1941"
+    },
+    "filters": {
+        "todos": "hammasi",
+        "ciencia": "fan",
+        "fe": "imon",
+        "filosofia": "falsafa",
+        "atualidades": "dolzarb"
+    },
+    "about": {
+        "title1": "Aql bilan sirning",
+        "title2": "uchrashgan joyi",
+        "desc1": "Logos & Cosmos — qat'iy va ochiq fikrlash makoni. Bu yerda fan va din raqib emas — bir xil tubsizlik oldida turgan turli savollardir.",
+        "desc2": "Falsafa, fizika, ilohiyot va madaniyat: soddalashtirishni rad etib, chuqurlik izlaydiganlar uchun bir joyda jamlangan.",
+        "stat1": "Nashr etilgan maqolalar",
+        "stat2": "Hamkor mualliflar",
+        "stat3": "Oylik o'quvchilar",
+        "stat4": "Nashr yillari"
+    },
+    "contact": {
+        "label": "Haftalik bulleten",
+        "title": "Qat'iy fikr, har hafta pochtangizda.",
+        "desc": "Algoritmlarsiz, chalg'ituvchi sarlavhalarsiz. Eng yaxshi maqolalar va tahririyat fikri bilan haftalik xat.",
+        "placeholder": "sizning@email.com",
+        "button": "obuna bo'lish"
+    },
+    "footer": {
+        "desc": "Fan, din, falsafa va madaniyat o'rtasidagi muloqotga bag'ishlangan mustaqil nashr.",
+        "sections_title": "Bo'limlar",
+        "publication_title": "Nashr",
+        "about_us": "Biz haqimizda",
+        "collaborate": "Hamkorlik",
+        "contact": "Aloqa",
+        "archive": "Arxiv",
+        "copyright": "© 2026 Logos & Cosmos. Barcha huquqlar himoyalangan.",
+        "developed": "ishlab chiquvchi"
+    }
+}
