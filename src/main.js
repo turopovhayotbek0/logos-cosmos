@@ -47,11 +47,10 @@ const cards = document.querySelectorAll('.card');
 
 filterButtons.forEach(btn => {
     btn.addEventListener('click', () => {
-        // active klassni almashtirish
         filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
 
-        const filterValue = btn.dataset.filter; // masalan "fe"
+        const filterValue = btn.dataset.filter;
 
         cards.forEach(card => {
             if (filterValue === 'todos' || card.dataset.category === filterValue) {
@@ -90,8 +89,9 @@ langOptions.forEach(option => {
 })
 
 // i18n asosiy funksiya
+
 const loadLanguage = async (lang) => {
-    const res = await fetch(`./src/lang/${lang}.json`)
+    const res = await fetch(`/lang/${lang}.json`)
     const dict = await res.json()
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
